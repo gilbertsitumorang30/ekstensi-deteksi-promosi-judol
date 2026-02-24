@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Deteksi Promosi Judi Online",
+  "version": "1.0",
+  "description": "Sembunyikan postingan yang mempromosukan judi online",
+  "permissions": [
+    "activeTab",
+     "tabs",
+     "scripting",
+     "storage"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"  
+  ],
+  
+  "action": {
+    "default_popup": "popup.html"
+  },
+   "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["hide.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

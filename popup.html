@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deteksi Promosi Judi Online</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="header">
+      <h3>🛡️ Anti Judi Online</h3>
+      <label class="switch">
+        <input type="checkbox" id="toggleProtection" />
+        <span class="slider"></span>
+      </label>
+      <span id="statusLabel">Proteksi: OFF</span>
+    </div>
+
+    <hr />
+
+    <div>
+      <p>Aksi ketika terdeteksi:</p>
+      <label
+        ><input
+          type="radio"
+          name="action"
+          value="hide"
+          id="actionHide"
+          disabled
+          checked
+        />
+        Sembunyikan</label
+      >
+
+      <label>
+        <input
+          type="radio"
+          name="action"
+          value="highlight"
+          id="actionHighlight"
+          disabled
+        />
+        Highlight
+      </label>
+    </div>
+
+    <div>
+      <p>Aktifkan di:</p>
+      <label><input type="checkbox" id="youtube" disabled /> YouTube</label
+      ><br />
+      <label><input type="checkbox" id="twitter" disabled /> Twitter</label
+      ><br />
+      <!-- <label><input type="checkbox" id="facebook" disabled /> Facebook</label> -->
+    </div>
+
+    <hr />
+    <div>
+      <p><b>Deteksi Terbaru:</b></p>
+      <span id="lastDetection">Belum ada deteksi.</span>
+      <!-- <span id="lastDetection">5 Unggahan Disembunyikan.</span> -->
+    </div>
+  </body>
+  <script src="./popup.js"></script>
+</html>
